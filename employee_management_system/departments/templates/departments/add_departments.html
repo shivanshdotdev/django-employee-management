@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add departments</title>
+</head>
+
+<body>
+    <h1>departments will be added from here</h1>
+    <div>
+        <form action="http://localhost:8000/departments_dashboard/insert_departments/" method="post">
+
+            {% csrf_token %}
+
+            Enter departments ID: <input type="number" name="dept_id" id="" value="{{key}}"  required  readonly> <br>
+
+            Enter Name: <input type="text" name="name" id="" pattern="[a-zA-Z ]+" required> <br>
+
+            Enter Location: <input type="text" name="location" id="" required> <br>
+
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+</body>
+
+</html>
